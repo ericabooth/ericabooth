@@ -3,7 +3,7 @@
 <p align="center">
   <b>Researcher &middot; Evaluation Specialist &middot; Statistical Programmer</b><br>
   <sub>Monitoring, Evaluation &amp; Learning &nbsp;|&nbsp; Austin, TX &nbsp;|&nbsp; <a href="https://texas2036.org">Texas&nbsp;2036</a></sub><br>
-  <sub><i>Alchemizing &#9749; caffeine into Stata code</i></sub>
+  <sub><i>Alchemizing &#9749; caffeine into Stata code</i></sub> 
 </p>
 
 <p align="center">
