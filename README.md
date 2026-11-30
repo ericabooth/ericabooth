@@ -114,7 +114,7 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 | `mergemap` <sub>v0.5.6</sub> | Maps every join in a do-file and what each did to the row count | [GitHub](https://github.com/ericabooth/mergemap-stata-public) |
 | `surveymap` <sub>v0.8.4</sub> | Survey flow maps that count answers, refusals and skips separately | [GitHub](https://github.com/ericabooth/surveymap-stata-public) |
 | `datadictionary` <sub>v1.0.2</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
-| `srctag` <sub>v2.0.1</sub> | Stamps variables with source lineage, then searches that provenance | [GitHub](https://github.com/ericabooth/srctag-stata-public) |
+| `srctag` <sub>v2.0.3</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included; `ssc install srctag`) | [GitHub](https://github.com/ericabooth/srctag-stata-public) |
 | `reshapehelper` <sub>v1.0.1</sub> | Diagnoses the data and suggests the reshape before you run it | `ssc install reshapehelper` |
 
 **Pull, package &amp; share**
