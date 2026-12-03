@@ -31,8 +31,7 @@ foundation-funded programs in **education, behavioral health and juvenile justic
 the tooling that makes that work reproducible. Currently at the non-partisan policy think tank
 **Texas 2036**, on data-driven policy for the state.
 
-
-### Start here
+### 
 
 **[→ The code portfolio](https://ericabooth.github.io/code-portfolio/)** — every tool I maintain,
 searchable by the problem it solves, with a gallery of what eleven of the packages actually produce.
