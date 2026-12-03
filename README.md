@@ -33,7 +33,7 @@ the tooling that makes that work reproducible. Currently at the non-partisan pol
 
 ### 
 
-**[→ The code portfolio](https://ericabooth.github.io/code-portfolio/)** — every tool I maintain,
+**[→ My Code Portfolio](https://ericabooth.github.io/code-portfolio/)** — every tool I maintain,
 searchable by the problem it solves, with a gallery of what eleven of the packages actually produce.
 
 ### Demos &amp; galleries
