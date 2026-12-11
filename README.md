@@ -180,4 +180,4 @@ machine-readability and transparency in public reporting.
 - **Email:** [eric.a.booth@gmail.com](mailto:eric.a.booth@gmail.com)
 - **RePEc / SSC:** [software and papers](https://econpapers.repec.org/RAS/pbo536.htm#author-software)
 <!-- - **OSF:** [osf.io/2n4k7](https://osf.io/2n4k7/) -->
-- **Statalist:** [active member and contributor](https://www.statalist.org/)
+- **Statalist:** [active member and contributor](https://www.statalist.org/forums/member/401-eric_a_booth)
