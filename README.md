@@ -110,7 +110,7 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 | Package | What it does | Install |
 |---|---|---|
 | `peerpick` <sub>v0.1.2</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
-| `rateshrink` <sub>v0.1.3</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals and reliability | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
+| `rateshrink` <sub>v0.2.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
 | `mergemap` <sub>v0.5.6</sub> | Maps every join in a do-file and what each did to the row count | [GitHub](https://github.com/ericabooth/mergemap-stata-public) |
 | `surveymap` <sub>v0.8.5</sub> | Survey flow maps that count answers, refusals and skips separately | [GitHub](https://github.com/ericabooth/surveymap-stata-public) |
 | `datadictionary` <sub>v1.0.2</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
@@ -153,7 +153,8 @@ researcher with the Texas Education Research Center and the Southwest Regional E
 Laboratory (REL).
 
 **Selected impact.** Published in the *Journal of Developmental Education*, *Party Politics*,
-*American Journal of Public Health* and the *Journal of Applied Research on Children*; co-author of
+*American Journal of Public Health*, the *Journal of Applied Research on Children* and *Health Services and
+Outcomes Research Methodology* ([a coherent beta-binomial reliability for quality measures](https://doi.org/10.1007/s10742-026-00403-x), 2026); co-author of
 a book from Teachers College Press; 80+ technical and evaluation reports. The CSG-sponsored study
 *Breaking Schools' Rules* provided statewide longitudinal analysis of school discipline and juvenile
 justice placement that informed state and federal legislative change, and was cited as a motivating
