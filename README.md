@@ -109,12 +109,12 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 
 | Package | What it does | Install |
 |---|---|---|
-| `peerpick` <sub>v0.1.2</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
-| `rateshrink` <sub>v0.2.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
-| `mergemap` <sub>v0.5.6</sub> | Maps every join in a do-file and what each did to the row count | [GitHub](https://github.com/ericabooth/mergemap-stata-public) |
-| `surveymap` <sub>v0.8.5</sub> | Survey flow maps that count answers, refusals and skips separately | [GitHub](https://github.com/ericabooth/surveymap-stata-public) |
+| `peerpick` <sub>v0.1.3</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
+| `rateshrink` <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
+| `mergemap` <sub>v0.5.8</sub> | Maps every join in a do-file and what each did to the row count | [GitHub](https://github.com/ericabooth/mergemap-stata-public) |
+| `surveymap` <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | [GitHub](https://github.com/ericabooth/surveymap-stata-public) |
 | `datadictionary` <sub>v1.0.2</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
-| `srctag` <sub>v2.0.3</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included; `ssc install srctag`) | [GitHub](https://github.com/ericabooth/srctag-stata-public) |
+| `srctag` <sub>v2.0.4</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included; `ssc install srctag`) | [GitHub](https://github.com/ericabooth/srctag-stata-public) |
 | `reshapehelper` <sub>v1.0.2</sub> | Diagnoses the data and suggests the reshape before you run it | `ssc install reshapehelper` |
 
 **Test &amp; verify**
@@ -122,7 +122,7 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 | Package | What it does | Install |
 |---|---|---|
 | `tripcheck` <sub>v0.1.1</sub> | Plants one fault at a time in your code or data and reports which ones your checks catch | [GitHub](https://github.com/ericabooth/tripcheck-stata-public) |
-| `driftcheck` <sub>v0.1.1</sub> | Freezes checked answers or results, then stops any run that drifts from them, such as LLM labels after a new release | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
+| `driftcheck` <sub>v0.2.0</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
 
 **Pull, package &amp; share**
 
@@ -131,7 +131,7 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 | `ercotapi` <sub>v1.0.2</sub> | Pulls ERCOT grid data — prices, load, generation — straight into Stata | [GitHub](https://github.com/ericabooth/ercotapi-stata-public) |
 | `webapi` <sub>v0.1.4</sub> | Fetches an authenticated JSON web API into Stata as a dataset | `ssc install webapi` |
 | `googlesheets` <sub>v0.1.7</sub> | Read, write and format Google Sheets without leaving Stata | `ssc install googlesheets` |
-| `datadeposit` <sub>v0.1.2</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
+| `datadeposit` <sub>v0.1.3</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
 | `projectbuilder` <sub>v2.1.2</sub> | Scaffolds a project folder with a numbered do-file pipeline | `ssc install projectbuilder` |
 
 <sub>Actively maintained, with the current version shown; the full set lives in the <a href="https://ericabooth.github.io/code-portfolio/">code portfolio</a>.</sub>
