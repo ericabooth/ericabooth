@@ -122,7 +122,7 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 | Package | What it does | Install |
 |---|---|---|
 | `tripcheck` <sub>v0.1.1</sub> | Plants one fault at a time in your code or data and reports which ones your checks catch | [GitHub](https://github.com/ericabooth/tripcheck-stata-public) |
-| `driftcheck` <sub>v0.2.0</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
+| `driftcheck` <sub>v0.2.1</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
 
 **Pull, package &amp; share**
 
