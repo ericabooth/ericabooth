@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ericabooth.github.io/code-portfolio/"><img alt="Code portfolio" src="https://img.shields.io/badge/code%20portfolio-81%20commands-0b6b6b?style=flat-square"></a>
-  <a href="https://econpapers.repec.org/RAS/pbo536.htm#author-software"><img alt="SSC" src="https://img.shields.io/badge/SSC%20archive-25%20modules-8a6a1f?style=flat-square"></a>
+  <a href="https://ericabooth.github.io/code-portfolio/"><img alt="Code portfolio" src="https://img.shields.io/badge/code%20portfolio-62%20commands-0b6b6b?style=flat-square"></a>
+  <a href="https://econpapers.repec.org/RAS/pbo536.htm#author-software"><img alt="SSC" src="https://img.shields.io/badge/SSC%20archive-29%20modules-8a6a1f?style=flat-square"></a>
   <a href="https://scholar.google.com/citations?user=dX8xU4UAAAAJ&hl=en"><img alt="Scholar" src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://orcid.org/0000-0001-9607-5979"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/eric-booth-746376a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
@@ -31,10 +31,29 @@ foundation-funded programs in **education, behavioral health and juvenile justic
 the tooling that makes that work reproducible. Currently at the non-partisan policy think tank
 **Texas 2036**, on data-driven policy for the state.
 
-### 
+**[→ My Code Portfolio](https://ericabooth.github.io/code-portfolio/)**: the tools I maintain,
+searchable by the problem each one solves, with a gallery of what 10 of the packages produce.
 
-**[→ My Code Portfolio](https://ericabooth.github.io/code-portfolio/)** — every tool I maintain,
-searchable by the problem it solves, with a gallery of what eleven of the packages actually produce.
+### The book
+
+<table>
+  <tr>
+    <td align="center" width="22%">
+      <a href="https://ericabooth.github.io/applied-evaluation-stata/"><img src="https://ericabooth.github.io/applied-evaluation-stata/assets/img/cover-front-sm.jpg" width="100%" alt="Front cover of Applied Program Evaluation Using Stata"></a>
+    </td>
+    <td>
+      <b><a href="https://ericabooth.github.io/applied-evaluation-stata/">Applied Program Evaluation Using Stata</a></b><br>
+      A Practical Workflow from Data to Deliverables<br>
+      <sub>Eric A. Booth and Elizabeth Teas. Applied Evidence Press, January 2027.</sub><br><br>
+      The book teaches the whole job of an analyst who works with a nonprofit, foundation, school
+      district, or public agency. It starts with an empty project folder and ends with a result the
+      client can open and trust.<br><br>
+      <a href="https://ericabooth.github.io/applied-evaluation-stata/">Website</a> &middot;
+      <a href="https://github.com/ericabooth/Book-Manuscript-Applied-Evaluation-Stata/blob/main/StataBook_main.pdf">Free PDF</a> &middot;
+      <a href="https://github.com/ericabooth/Book-Manuscript-Applied-Evaluation-Stata">Code and data</a>
+    </td>
+  </tr>
+</table>
 
 ### Demos &amp; galleries
 
@@ -97,46 +116,44 @@ searchable by the problem it solves, with a gallery of what eleven of the packag
 
 | Package | What it does | Install |
 |---|---|---|
-| `dashboardbuilder` <sub>v1.3.5</sub> | Self-contained interactive HTML dashboards, written from a do-file | `ssc install dashboardbuilder` |
-| `statashiny` <sub>v1.5.5</sub> | Shiny-style widgets that recompute in the browser | `ssc install statashiny` |
-| `sparkta2` <sub>v0.8.14</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
-| `webdoc2` <sub>v1.1.6</sub> | Turns the do-file that made the numbers into the page that reports them | [GitHub](https://github.com/ericabooth/webdoc2-stata-public) |
-| `googlechart` <sub>v0.1.8</sub> | Google Charts and dashboards driven straight from Stata | `ssc install googlechart` |
-| `statplot` <sub>v1.3.0</sub> | Plots of summary statistics, by category *(with Nicholas J. Cox)* | `ssc install statplot` |
-| `gpolish` <sub>v0.7.0</sub> | Publication-style Stata graphs: direct end labels, point labels with leader lines, callouts and brackets, a matplotlib render (gr2mpl) and a reproducible label-placement benchmark | [GitHub](https://github.com/ericabooth/gpolish-stata-public) |
+| [`dashboardbuilder`](https://github.com/ericabooth/dashboardbuilder-stata-public) <sub>v1.3.5</sub> | Self-contained interactive HTML dashboards, written from a do-file | `ssc install dashboardbuilder` |
+| [`statashiny`](https://github.com/ericabooth/StataShiny-public) <sub>v1.5.5</sub> | Shiny-style widgets that recompute in the browser | `ssc install statashiny` |
+| [`sparkta2`](https://github.com/ericabooth/sparkta2-stata-public) <sub>v0.8.14</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
+| [`webdoc2`](https://github.com/ericabooth/webdoc2-stata-public) <sub>v1.1.6</sub> | Turns the do-file that made the numbers into the page that reports them | [GitHub](https://github.com/ericabooth/webdoc2-stata-public) |
+| [`googlechart`](https://github.com/ericabooth/googlechart-stata-public) <sub>v0.1.9</sub> | Google Charts and dashboards driven straight from Stata | `ssc install googlechart` |
+| [`statplot`](https://ideas.repec.org/c/boc/bocode/s457248.html) <sub>v1.3.3</sub> | Plots of summary statistics, by category *(with Nicholas J. Cox)* | `ssc install statplot` |
+| [`gpolish`](https://github.com/ericabooth/gpolish-stata-public) <sub>v0.7.0</sub> | Publication-style Stata graphs: direct end labels, point labels with leader lines, callouts and brackets, a matplotlib render (gr2mpl) and a reproducible label-placement benchmark | [GitHub](https://github.com/ericabooth/gpolish-stata-public) |
 
 **Analyze, inspect &amp; document**
 
 | Package | What it does | Install |
 |---|---|---|
-| `peerpick` <sub>v0.1.3</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
-| `rateshrink` <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
-| `mergemap` <sub>v0.5.8</sub> | Maps every join in a do-file and what each did to the row count | [GitHub](https://github.com/ericabooth/mergemap-stata-public) |
-| `surveymap` <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | [GitHub](https://github.com/ericabooth/surveymap-stata-public) |
-| `datadictionary` <sub>v1.0.2</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
-| `srctag` <sub>v2.0.4</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included; `ssc install srctag`) | [GitHub](https://github.com/ericabooth/srctag-stata-public) |
-| `reshapehelper` <sub>v1.0.2</sub> | Diagnoses the data and suggests the reshape before you run it | `ssc install reshapehelper` |
+| [`peerpick`](https://github.com/ericabooth/peerpick-stata-public) <sub>v0.2.1</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
+| [`rateshrink`](https://github.com/ericabooth/rateshrink-stata-public) <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
+| [`mergemap`](https://github.com/ericabooth/mergemap-stata-public) <sub>v0.5.8</sub> | Maps every join in a do-file and what each did to the row count | `ssc install mergemap` |
+| [`surveymap`](https://github.com/ericabooth/surveymap-stata-public) <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | `ssc install surveymap` |
+| [`datadictionary`](https://github.com/ericabooth/datadictionary-stata-public) <sub>v1.0.3</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
+| [`srctag`](https://github.com/ericabooth/srctag-stata-public) <sub>v2.0.4</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included) | `ssc install srctag` |
+| [`reshapehelper`](https://github.com/ericabooth/reshapehelper-stata-public) <sub>v1.0.2</sub> | Diagnoses the data and suggests the reshape before you run it | `ssc install reshapehelper` |
 
 **Test &amp; verify**
 
 | Package | What it does | Install |
 |---|---|---|
-| `tripcheck` <sub>v0.1.1</sub> | Plants one fault at a time in your code or data and reports which ones your checks catch | [GitHub](https://github.com/ericabooth/tripcheck-stata-public) |
-| `driftcheck` <sub>v0.2.1</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
+| [`tripcheck`](https://github.com/ericabooth/tripcheck-stata-public) <sub>v0.1.1</sub> | Plants one fault at a time in your code or data and reports which ones your checks catch | [GitHub](https://github.com/ericabooth/tripcheck-stata-public) |
+| [`driftcheck`](https://github.com/ericabooth/driftcheck-stata-public) <sub>v0.2.1</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
 
 **Pull, package &amp; share**
 
 | Package | What it does | Install |
 |---|---|---|
-| `ercotapi` <sub>v1.0.2</sub> | Pulls ERCOT grid data — prices, load, generation — straight into Stata | [GitHub](https://github.com/ericabooth/ercotapi-stata-public) |
-| `webapi` <sub>v0.1.4</sub> | Fetches an authenticated JSON web API into Stata as a dataset | `ssc install webapi` |
-| `googlesheets` <sub>v0.1.7</sub> | Read, write and format Google Sheets without leaving Stata | `ssc install googlesheets` |
-| `datadeposit` <sub>v0.1.3</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
-| `projectbuilder` <sub>v2.1.2</sub> | Scaffolds a project folder with a numbered do-file pipeline | `ssc install projectbuilder` |
+| [`ercotapi`](https://github.com/ericabooth/ercotapi-stata-public) <sub>v1.0.2</sub> | Pulls ERCOT grid data — prices, load, generation — straight into Stata | [GitHub](https://github.com/ericabooth/ercotapi-stata-public) |
+| [`webapi`](https://github.com/ericabooth/WebAPI-stata-public) <sub>v0.1.5</sub> | Fetches an authenticated JSON web API into Stata as a dataset | `ssc install webapi` |
+| [`googlesheets`](https://github.com/ericabooth/googlesheets-stata-public) <sub>v0.1.7</sub> | Read, write and format Google Sheets without leaving Stata | `ssc install googlesheets` |
+| [`datadeposit`](https://github.com/ericabooth/datadeposit) <sub>v0.1.3</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
+| [`projectbuilder`](https://github.com/ericabooth/projectbuilder-stata-public) <sub>v2.1.2</sub> | Scaffolds a project folder with a numbered do-file pipeline | `ssc install projectbuilder` |
 
-<sub>Actively maintained, with the current version shown; the full set lives in the <a href="https://ericabooth.github.io/code-portfolio/">code portfolio</a>.</sub>
-
-
+<sub>The version shown is the one on GitHub; SSC can be a release behind. The full set is in the <a href="https://ericabooth.github.io/code-portfolio/">code portfolio</a>.</sub>
 
 <details>
 <summary><b>Background &amp; expertise</b></summary>
@@ -155,7 +172,7 @@ Laboratory (REL).
 **Selected impact.** Published in the *Journal of Developmental Education*, *Party Politics*,
 *American Journal of Public Health*, the *Journal of Applied Research on Children* and *Health Services and
 Outcomes Research Methodology* ([a coherent beta-binomial reliability for quality measures](https://doi.org/10.1007/s10742-026-00403-x), 2026); co-author of
-a book from Teachers College Press; 80+ technical and evaluation reports. The CSG-sponsored study
+a chapter in *Closing the School Discipline Gap* (Teachers College Press, 2015); 80+ technical and evaluation reports. The CSG-sponsored study
 *Breaking Schools' Rules* provided statewide longitudinal analysis of school discipline and juvenile
 justice placement that informed state and federal legislative change, and was cited as a motivating
 study for President Obama's *My Brother's Keeper* initiative.
@@ -167,7 +184,7 @@ study for President Obama's *My Brother's Keeper* initiative.
 - **Study design** — lead investigator on large longitudinal studies and RCTs, including designs built for messy collection and hard-to-retain participants.
 
 **Teaching.** Workshops on applied evaluation, including AI-assisted methods — most recently the
-NSF-funded *Research in Excellence* workshop at Prairie View A&amp;M and the Texas Evaluation Network
+NSF-funded *Excellence in Research* summer workshop at Prairie View A&amp;M and the Texas Evaluation Network
 annual meeting.
 
 **Data advocacy.** State-level data modernization and data-rescue work: harmonization,
@@ -177,7 +194,7 @@ machine-readability and transparency in public reporting.
 
 ---
 
-- **Website:** [www.eric-booth.com](https://sites.google.com/site/ericabooth/cv/mycv)
+- **CV and publications:** [sites.google.com/site/ericabooth](https://sites.google.com/site/ericabooth/cv/mycv)
 - **Email:** [eric.a.booth@gmail.com](mailto:eric.a.booth@gmail.com)
 - **RePEc / SSC:** [software and papers](https://econpapers.repec.org/RAS/pbo536.htm#author-software)
 <!-- - **OSF:** [osf.io/2n4k7](https://osf.io/2n4k7/) -->
