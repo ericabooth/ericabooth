@@ -34,8 +34,6 @@ the tooling that makes that work reproducible. Currently at the non-partisan pol
 **[→ My Code Portfolio](https://ericabooth.github.io/code-portfolio/)**: the tools I maintain,
 searchable by the problem each one solves, with a gallery of what 10 of the packages produce.
 
-### The book
-
 <table>
   <tr>
     <td align="center" width="22%">
@@ -45,9 +43,9 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
       <b><a href="https://ericabooth.github.io/applied-evaluation-stata/">Applied Program Evaluation Using Stata</a></b><br>
       A Practical Workflow from Data to Deliverables<br>
       <sub>Eric A. Booth and Elizabeth Teas. Applied Evidence Press, January 2027.</sub><br><br>
-      The book teaches the whole job of an analyst who works with a nonprofit, foundation, school
-      district, or public agency. It starts with an empty project folder and ends with a result the
-      client can open and trust.<br><br>
+      A detailed guide to the entire workflow of an applied researcher who works with nonprofits,
+      foundations, school districts, and public agencies: setting up the project, collecting and
+      cleaning data, estimating effects, and delivering reports and dashboards.<br><br>
       <a href="https://ericabooth.github.io/applied-evaluation-stata/">Website</a> &middot;
       <a href="https://github.com/ericabooth/Book-Manuscript-Applied-Evaluation-Stata/blob/main/StataBook_main.pdf">Free PDF</a> &middot;
       <a href="https://github.com/ericabooth/Book-Manuscript-Applied-Evaluation-Stata">Code and data</a>
