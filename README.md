@@ -116,7 +116,7 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 |---|---|---|
 | [`dashboardbuilder`](https://github.com/ericabooth/dashboardbuilder-stata-public) <sub>v1.3.5</sub> | Self-contained interactive HTML dashboards, written from a do-file | `ssc install dashboardbuilder` |
 | [`statashiny`](https://github.com/ericabooth/StataShiny-public) <sub>v1.5.5</sub> | Shiny-style widgets that recompute in the browser | `ssc install statashiny` |
-| [`sparkta2`](https://github.com/ericabooth/sparkta2-stata-public) <sub>v0.8.14</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
+| [`sparkta2`](https://github.com/ericabooth/sparkta2-stata-public) <sub>v0.8.15</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
 | [`webdoc2`](https://github.com/ericabooth/webdoc2-stata-public) <sub>v1.1.6</sub> | Turns the do-file that made the numbers into the page that reports them | [GitHub](https://github.com/ericabooth/webdoc2-stata-public) |
 | [`googlechart`](https://github.com/ericabooth/googlechart-stata-public) <sub>v0.1.9</sub> | Google Charts and dashboards driven straight from Stata | `ssc install googlechart` |
 | [`statplot`](https://ideas.repec.org/c/boc/bocode/s457248.html) <sub>v1.3.3</sub> | Plots of summary statistics, by category *(with Nicholas J. Cox)* | `ssc install statplot` |
@@ -128,7 +128,7 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 |---|---|---|
 | [`peerpick`](https://github.com/ericabooth/peerpick-stata-public) <sub>v0.2.1</sub> | Picks a comparison group for one unit, then tests how much it mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
 | [`rateshrink`](https://github.com/ericabooth/rateshrink-stata-public) <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
-| [`mergemap`](https://github.com/ericabooth/mergemap-stata-public) <sub>v0.5.8</sub> | Maps every join in a do-file and what each did to the row count | `ssc install mergemap` |
+| [`mergemap`](https://github.com/ericabooth/mergemap-stata-public) <sub>v0.5.9</sub> | Maps every join in a do-file and what each did to the row count | `ssc install mergemap` |
 | [`surveymap`](https://github.com/ericabooth/surveymap-stata-public) <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | `ssc install surveymap` |
 | [`datadictionary`](https://github.com/ericabooth/datadictionary-stata-public) <sub>v1.0.3</sub> | Over-time-ready codebooks across survey waves | `ssc install datadictionary` |
 | [`srctag`](https://github.com/ericabooth/srctag-stata-public) <sub>v2.0.4</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included) | `ssc install srctag` |
