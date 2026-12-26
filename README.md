@@ -114,11 +114,11 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 
 | Package | What it does | Install |
 |---|---|---|
-| [`dashboardbuilder`](https://github.com/ericabooth/dashboardbuilder-stata-public) <sub>v1.3.5</sub> | Self-contained interactive HTML dashboards, written from a do-file | `ssc install dashboardbuilder` |
-| [`statashiny`](https://github.com/ericabooth/StataShiny-public) <sub>v1.5.5</sub> | Shiny-style widgets that recompute in the browser | `ssc install statashiny` |
-| [`sparkta2`](https://github.com/ericabooth/sparkta2-stata-public) <sub>v0.8.15</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
-| [`webdoc2`](https://github.com/ericabooth/webdoc2-stata-public) <sub>v1.1.7</sub> | Turns the do-file that made the numbers into the page that reports them | [GitHub](https://github.com/ericabooth/webdoc2-stata-public) |
-| [`googlechart`](https://github.com/ericabooth/googlechart-stata-public) <sub>v0.1.9</sub> | Google Charts and dashboards driven straight from Stata | `ssc install googlechart` |
+| [`dashboardbuilder`](https://github.com/ericabooth/dashboardbuilder-stata-public) <sub>v1.3.6</sub> | Self-contained interactive HTML dashboards, written from a do-file | `ssc install dashboardbuilder` |
+| [`statashiny`](https://github.com/ericabooth/StataShiny-public) <sub>v1.5.6</sub> | Shiny-style widgets that recompute in the browser | `ssc install statashiny` |
+| [`sparkta2`](https://github.com/ericabooth/sparkta2-stata-public) <sub>v0.8.17</sub> | Interactive small-multiple and county maps, charts and dashboards | [GitHub](https://github.com/ericabooth/sparkta2-stata-public) |
+| [`webdoc2`](https://github.com/ericabooth/webdoc2-stata-public) <sub>v1.1.8</sub> | Turns the do-file that made the numbers into the page that reports them | [GitHub](https://github.com/ericabooth/webdoc2-stata-public) |
+| [`googlechart`](https://github.com/ericabooth/googlechart-stata-public) <sub>v0.1.10</sub> | Google Charts and dashboards driven straight from Stata | `ssc install googlechart` |
 | [`statplot`](https://ideas.repec.org/c/boc/bocode/s457248.html) <sub>v1.3.3</sub> | Plots of summary statistics, by category *(with Nicholas J. Cox)* | `ssc install statplot` |
 | [`gpolish`](https://github.com/ericabooth/gpolish-stata-public) <sub>v0.7.0</sub> | Publication-style Stata graphs: direct end labels, point labels with leader lines, callouts and brackets, a matplotlib render (gr2mpl) and a reproducible label-placement benchmark | [GitHub](https://github.com/ericabooth/gpolish-stata-public) |
 
@@ -129,9 +129,9 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 | [`peerpick`](https://github.com/ericabooth/peerpick-stata-public) <sub>v0.3.0</sub> | Picks comparison units with similar characteristics, compares ways of choosing them, and tests how much the choice mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
 | [`rateshrink`](https://github.com/ericabooth/rateshrink-stata-public) <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
 | [`mergemap`](https://github.com/ericabooth/mergemap-stata-public) <sub>v0.5.9</sub> | Maps every join in a do-file and what each did to the row count | `ssc install mergemap` |
-| [`surveymap`](https://github.com/ericabooth/surveymap-stata-public) <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | `ssc install surveymap` |
-| [`datadictionary`](https://github.com/ericabooth/datadictionary-stata-public) <sub>v1.0.3</sub> | Over-time-ready codebooks across survey waves *(with Elizabeth Teas)* | `ssc install datadictionary` |
-| [`srctag`](https://github.com/ericabooth/srctag-stata-public) <sub>v2.0.4</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included) *(with Elizabeth Teas)* | `ssc install srctag` |
+| [`surveymap`](https://github.com/ericabooth/surveymap-stata-public) <sub>v0.8.8</sub> | Survey flow maps that count answers, refusals and skips separately | `ssc install surveymap` |
+| [`datadictionary`](https://github.com/ericabooth/datadictionary-stata-public) <sub>v1.0.4</sub> | Over-time-ready codebooks across survey waves *(with Elizabeth Teas)* | `ssc install datadictionary` |
+| [`srctag`](https://github.com/ericabooth/srctag-stata-public) <sub>v2.0.5</sub> | Stamps variables with source lineage, then searches that provenance (`srcfind` included) *(with Elizabeth Teas)* | `ssc install srctag` |
 | [`reshapehelper`](https://github.com/ericabooth/reshapehelper-stata-public) <sub>v1.0.2</sub> | Diagnoses the data and suggests the reshape before you run it | `ssc install reshapehelper` |
 
 **Test &amp; verify**
@@ -139,17 +139,17 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 | Package | What it does | Install |
 |---|---|---|
 | [`tripcheck`](https://github.com/ericabooth/tripcheck-stata-public) <sub>v0.1.1</sub> | Plants one fault at a time in your code or data and reports which ones your checks catch | [GitHub](https://github.com/ericabooth/tripcheck-stata-public) |
-| [`driftcheck`](https://github.com/ericabooth/driftcheck-stata-public) <sub>v0.2.1</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
+| [`driftcheck`](https://github.com/ericabooth/driftcheck-stata-public) <sub>v0.2.2</sub> | Checks for LLM drift: compares new LLM answers and results with a saved reference dataset a person checked, and stops the do-file when they change | [GitHub](https://github.com/ericabooth/driftcheck-stata-public) |
 
 **Pull, package &amp; share**
 
 | Package | What it does | Install |
 |---|---|---|
-| [`ercotapi`](https://github.com/ericabooth/ercotapi-stata-public) <sub>v1.0.2</sub> | Pulls ERCOT grid data — prices, load, generation — straight into Stata | [GitHub](https://github.com/ericabooth/ercotapi-stata-public) |
+| [`ercotapi`](https://github.com/ericabooth/ercotapi-stata-public) <sub>v1.0.3</sub> | Pulls ERCOT grid data — prices, load, generation — straight into Stata | [GitHub](https://github.com/ericabooth/ercotapi-stata-public) |
 | [`webapi`](https://github.com/ericabooth/WebAPI-stata-public) <sub>v0.1.5</sub> | Fetches an authenticated JSON web API into Stata as a dataset | `ssc install webapi` |
-| [`googlesheets`](https://github.com/ericabooth/googlesheets-stata-public) <sub>v0.1.7</sub> | Read, write and format Google Sheets without leaving Stata | `ssc install googlesheets` |
-| [`datadeposit`](https://github.com/ericabooth/datadeposit) <sub>v0.1.3</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
-| [`projectbuilder`](https://github.com/ericabooth/projectbuilder-stata-public) <sub>v2.1.2</sub> | Scaffolds a project folder with a numbered do-file pipeline *(with Elizabeth Teas)* | `ssc install projectbuilder` |
+| [`googlesheets`](https://github.com/ericabooth/googlesheets-stata-public) <sub>v0.1.8</sub> | Read, write and format Google Sheets without leaving Stata | `ssc install googlesheets` |
+| [`datadeposit`](https://github.com/ericabooth/datadeposit) <sub>v0.1.5</sub> | Archive-ready copies of a dataset for Stata, R and Python in one step | [GitHub](https://github.com/ericabooth/datadeposit) |
+| [`projectbuilder`](https://github.com/ericabooth/projectbuilder-stata-public) <sub>v2.1.4</sub> | Scaffolds a project folder with a numbered do-file pipeline *(with Elizabeth Teas)* | `ssc install projectbuilder` |
 
 <sub>The version shown is the one on GitHub (for statplot, on SSC); SSC can be a release behind. The full set is in the <a href="https://ericabooth.github.io/code-portfolio/">code portfolio</a>.</sub>
 
