@@ -126,7 +126,7 @@ searchable by the problem each one solves, with a gallery of what 10 of the pack
 
 | Package | What it does | Install |
 |---|---|---|
-| [`peerpick`](https://github.com/ericabooth/peerpick-stata-public) <sub>v0.3.0</sub> | Picks a comparison group for one unit, compares 10 ways of choosing it, and tests how much the choice mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
+| [`peerpick`](https://github.com/ericabooth/peerpick-stata-public) <sub>v0.3.0</sub> | Picks comparison units with similar characteristics, compares ways of choosing them, and tests how much the choice mattered | [GitHub](https://github.com/ericabooth/peerpick-stata-public) |
 | [`rateshrink`](https://github.com/ericabooth/rateshrink-stata-public) <sub>v0.3.0</sub> | Empirical-Bayes shrinkage for rates with small denominators, with intervals, reliability, the Adams comparison and benchmark probabilities from [our 2026 paper](https://doi.org/10.1007/s10742-026-00403-x) | [GitHub](https://github.com/ericabooth/rateshrink-stata-public) |
 | [`mergemap`](https://github.com/ericabooth/mergemap-stata-public) <sub>v0.5.9</sub> | Maps every join in a do-file and what each did to the row count | `ssc install mergemap` |
 | [`surveymap`](https://github.com/ericabooth/surveymap-stata-public) <sub>v0.8.7</sub> | Survey flow maps that count answers, refusals and skips separately | `ssc install surveymap` |
